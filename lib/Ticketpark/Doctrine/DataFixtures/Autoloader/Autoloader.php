@@ -54,7 +54,7 @@ abstract class Autoloader extends Fixture
      * @param array $setterMethods
      * @param array $treatAsSingle
      */
-    public function autoload(array $data, ObjectManager $manager, array $setterMethods = null, array $treatAsSingle = array())
+    public function autoload(array $data, ObjectManager $manager, ?array $setterMethods = null, array $treatAsSingle = array())
     {
         $entityClass = $this->getEntityClass();
         $referencePrefix = $this->getReferencePrefix();
